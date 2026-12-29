@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="title desc">
+<title id="title">Anchal Kakadia, full-stack software engineer</title>
+<desc id="desc">My career drawn like a Git history: two degrees on the main line, two internships that branch off and merge back, and two current roles as open branches.</desc>
+<style>
+@keyframes draw{from{stroke-dashoffset:1.01}to{stroke-dashoffset:0}}
+.line path{stroke-dasharray:1 2;animation:draw linear backwards}
+@media(prefers-reduced-motion:reduce){.line path{animation:none}}
+</style>
+<rect width="1200" height="350" rx="24" fill="#17132f"/>
+<g font-family="Arial,Helvetica,sans-serif"><text x="50" y="86" fill="#fff" font-weight="700" font-size="56" letter-spacing="-1.5">Anchal Kakadia</text>
+<text x="52" y="126" fill="#c9c3e0" font-size="24">Full-stack software engineer</text>
+<g fill="#fff" font-size="20"><text x="150" y="282" text-anchor="middle">Navrachana</text><text x="370" y="282" text-anchor="middle">MahiTech</text><text x="590" y="282" text-anchor="middle">NC State</text><text x="810" y="282" text-anchor="middle">Tailon Labs</text><text x="1050" y="168" text-anchor="middle">EnBiSys Lab, now</text><text x="1050" y="320" text-anchor="middle">Vitelis, now</text></g></g>
+<g class="line" fill="none" stroke="#ff927f" stroke-width="4" stroke-linecap="round">
+<path d="M50 238 H950" pathLength="1" style="animation-delay:0.00s;animation-duration:1.5s"/>
+<path d="M270 238 C310 238 300 184 334 184 H406 C440 184 430 238 470 238" pathLength="1" style="animation-delay:0.37s;animation-duration:0.5s"/>
+<path d="M710 238 C750 238 740 184 774 184 H846 C880 184 870 238 910 238" pathLength="1" style="animation-delay:1.10s;animation-duration:0.5s"/>
+<path d="M950 238 C992 238 978 190 1016 190 H1150" pathLength="1" style="animation-delay:1.50s;animation-duration:0.6s"/>
+<path d="M950 238 C992 238 978 286 1016 286 H1150" pathLength="1" style="animation-delay:1.50s;animation-duration:0.6s"/>
+</g><circle cx="150" cy="238" r="9" fill="#ff927f"/><circle cx="370" cy="184" r="9" fill="#ff927f"/><circle cx="590" cy="238" r="9" fill="#ff927f"/><circle cx="810" cy="184" r="9" fill="#ff927f"/><circle cx="1040" cy="190" r="12" fill="#fff"/><circle cx="1040" cy="286" r="12" fill="#fff"/></svg>
